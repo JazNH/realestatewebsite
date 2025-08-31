@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Real Estate Journey Starts Here</title>
+
+  <!-- Google Fonts: Inter for modern, clean professional style -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  
+  <!-- Link to External CSS -->
+  <link rel="stylesheet" href="styles.css" />
+  
+  <!-- Link to External JavaScript -->
+  <script src="script-nh.js" defer></script>
+
+  <!-- Add styles here for scrollable county/city containers -->
+  <style>
+    /* Make the county and city container scrollable */
+    #county-form-container, #city-form-container {
+      max-height: auto;  /* Adjust height as needed */
+      overflow-y: auto;    /* Enable vertical scrolling */
+    }
+  </style>
+
+</head>
+<body>
+
+  <!-- Fixed Contact Bar -->
+  <div class="fixed-contact-bar">
+    <div class="contact-info">
+      <span class="contact-name">Jaz Singh - Senior Real Estate Expert</span>
+      <span class="contact-name">EXP Realty</span>
+      <span class="contact-number">📞 (978) 483-9502</span>
+    </div>
+  </div>
+
+  <!-- Form Section -->
+  <div class="form-container">
+    <form action="#" method="post" class="form" id="first-form-container">
+      <h2>What would you like to do?</h2>
+      <div class="question">
+        <label for="buy-sell">Would you like to buy or sell a home?</label>
+        <select id="buy-sell" name="buy-sell" required>
+          <option value="" disabled selected>Select an option</option>
+          <option value="buy">Buy</option>
+          <option value="sell">Sell</option>
+        </select>
+      </div>
+      <button type="button" id="next-btn" class="submit-btn">Next</button>
+    </form>
+
+    <!-- Second Form Container (will appear after 'Next' button click) -->
+    <div class="form" id="county-form-container" style="display: none;"></div>
+
+    <!-- Third Form Container (will appear after 'Next' button click) -->
+    <div class="form" id="city-form-container" style="display: none;"></div>
+
+    <!-- Back Button -->
+    <a href="index.html" class="back-btn">← Back</a>
+  </div>
+
+  <!-- The second form will be dynamically inserted via JavaScript -->
+
+</body>
+</html>
